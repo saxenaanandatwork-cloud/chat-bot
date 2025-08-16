@@ -1,0 +1,21 @@
+# Ignore python virtual environments
+myenv/
+venv/
+__pychache__/
+*.pyc
+
+# Ignore large data files
+*.pkl
+*.h5
+*.pt
+*.dll
+*.so
+
+# Ignore Node.js dependencies
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Ignore system files
+.DS_Store
+Thumbs.db
